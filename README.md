@@ -63,5 +63,6 @@ AIC354-ML-Assignment/
 
 ## Author
 
-Your Name
+Muhammad Sohaib
+(sp24-bcs-004 A)
 
